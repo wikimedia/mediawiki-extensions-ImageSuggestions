@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"imagesuggestions-desc": "El aviza l’utensa de imàjini potensiałmente utiłi par łe voze",
+	"imagesuggestions-notification-message-article": "Gavémo catà na imàjine che podarìa ndar ben par ła pàjina '''$1''' inte i {{GENDER:$2|to}} osservà spesiałi.",
+	"imagesuggestions-notification-message-section": "Gavémo catà na imàjine che podarìa ndar ben par ła sesion '''$1''' inte ła pàjina '''$2''' inte i {{GENDER:$3|to}} osservà spesiałi.",
+	"imagesuggestions-notification-message-bundle": "Gavémo catà varie imàjini che podarìa ndar ben par ła pàjina '''$1''' inte i {{GENDER:$2|to}} osservà spesiałi.",
+	"imagesuggestions-notification-bundle-article": "Varda l’imàjine consejà par ła voze",
+	"imagesuggestions-notification-bundle-section": "Varda l’imàjine consejà par ła sesion '''$1'''",
+	"imagesuggestions-notification-link-text-article": "Varda ła voze",
+	"imagesuggestions-notification-link-text-section": "Varda ła sesion",
+	"imagesuggestions-notification-link-text-image": "Revixa l’imàjine",
+	"imagesuggestions-notification-link-text-help": "Juto",
+	"echo-category-title-image-suggestions": "Conseji de imàjini",
+	"echo-pref-tooltip-image-suggestions": "Avìzame quando che ghe xe na imàjine consejà par na voze fra i me osservà spesiałi."
+}
