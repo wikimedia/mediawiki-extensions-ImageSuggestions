@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"imagesuggestions-notification-link-text-section": "حصہ ݙیکھو",
-	"imagesuggestions-notification-link-text-image": "تصویر تے نظرثانی کرو"
+	"imagesuggestions-notification-link-text-image": "تصویر تے نظرثانی کرو",
+	"echo-category-title-image-suggestions": "تصویر تجویزاں"
 }
